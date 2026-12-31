@@ -18,6 +18,8 @@ Pause before leaving the game. Progress is stored on this device. Reopen the gam
 
 ## Reporting an issue
 
+Email [bc.game.supports@gmail.com](mailto:bc.game.supports@gmail.com) for help. No GitHub account is needed.
+
 Include your device model, operating system, game version and what happened just before the problem. Leave passwords and personal information out of screenshots.
 
 [Report an issue](https://github.com/boao-james-chen/ember-pass-support/issues/new) · [Privacy policy](Privacy.md)
