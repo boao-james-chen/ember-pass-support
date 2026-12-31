@@ -6,4 +6,4 @@ The game stores your settings, collection, records and current run locally on yo
 
 If you contact support, the developer receives the information you choose to send and uses it to respond to your request.
 
-For privacy questions, use [Ember Pass support](https://github.com/boao-james-chen/ember-pass-support/issues/new). Reports are public. Do not post personal information.
+For privacy questions, email [bc.game.supports@gmail.com](mailto:bc.game.supports@gmail.com).
