@@ -1,4 +1,4 @@
-# Ember Pass support
+# Journey to the West: Xiyou support
 
 ## How do I steer the staff?
 

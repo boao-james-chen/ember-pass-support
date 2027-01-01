@@ -1,6 +1,6 @@
-# Ember Pass privacy policy
+# Journey to the West: Xiyou privacy policy
 
-Ember Pass works offline. The game does not collect, transmit, sell or share personal data. It has no accounts, advertising, tracking or third-party analytics.
+Journey to the West: Xiyou works offline. The game does not collect, transmit, sell or share personal data. It has no accounts, advertising, tracking or third-party analytics.
 
 The game stores your settings, collection, records and current run locally on your device so you can resume playing. The developer cannot access these saves remotely.
 
